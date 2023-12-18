@@ -22,10 +22,12 @@ El documento del proyecto tendrá (al menos) que sintetizar los siguientes apart
 
 Miembro del equipo  | Horas | Commits | LoC | Test | Issues | Incremento |
 ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |  ------------- | 
-[Apellidos, nombre](https://github.com/nombredeusuariodegithub) | HH | XX | YY | ZZ | II | Descripción breve 
-[Apellidos, nombre](https://github.com/nombredeusuariodegithub) | HH | XX | YY | ZZ | II | Descripción breve 
-[Apellidos, nombre](https://github.com/nombredeusuariodegithub) | HH | XX | YY | ZZ | II | Descripción breve 
-**TOTAL** | tHH  | tXX | tYY | tZZ | tII | Descripción breve 
+[Antoñanzas del Villar, Lucas](https://github.com/lucantdel) | 35 | 34 | 402 | ZZ | 7 | Exportacion censos CSV 
+[Garcia Garcia, Jaime](https://github.com/jaimegg177) | 25 | 11 | 259 | ZZ | II | Exportacion censos XML 
+[Gomez Romero, Guillermo](https://github.com/guillegomezz8) | 25 | 26 | 402 | 6 | 7 | Frontend administracion censo ,Reutilizacion de censos y Nuevos atributos al censo
+[Moreno Perez, Juan Carlos](https://github.com/juancarlos1907) | 30 | 25 | 706 | ZZ | 7 | Descripción breve 
+[Navarro Sicre, Manuel](https://github.com/mannavsic) | 28 | XX | YY | ZZ | II | Descripción breve  
+**TOTAL** | 143 | tXX | tYY | tZZ | tII 
 
 La tabla contiene la información de cada miembro del proyecto y el total de la siguiente forma: 
   * Horas: número de horas empleadas en el proyecto
@@ -34,12 +36,6 @@ La tabla contiene la información de cada miembro del proyecto y el total de la 
   * Test: solo contar los test realizados por el equipo nuevos
   * Issues: solo contar las issues gestionadas dentro del proyecto y que hayan sido gestionadas por el equipo
   * Incremento: principal incremento funcional del que se ha hecho cargo el miembro del proyecto
-
-### Integración con otros equipos
-Equipos con los que se ha integrado y los motivos por lo que lo ha hecho y lugar en el que se ha dado la integración: 
-* [Nombre-del-equipo](https://github.com/nombredeusuariodegithub): breve descripción de la integración 
-* [Nombre-del-equipo](https://github.com/nombredeusuariodegithub): breve descripción de la integración 
-* [Nombre-del-equipo](https://github.com/nombredeusuariodegithub): breve descripción de la integración 
 
 ## Resumen ejecutivo (800 palabras aproximadamente)
 Se sintetizará de un vistazo lo hecho en el trabajo y los datos fundamentales. Se usarán palabras para resumir el proyecto presentado. Contendrá, al menos la siguiente información: 
@@ -50,8 +46,14 @@ Se explicará el sistema desarrollado desde un punto de vista funcional y arquit
 ### Visión global del proceso de desarrollo (1.500 palabras aproximadamente)
 Debe dar una visión general del proceso que ha seguido enlazándolo con las herramientas que ha utilizado. Ponga un ejemplo de un cambio que se proponga al sistema y cómo abordaría todo el ciclo hasta tener ese cambio en producción. Los detalles de cómo hacer el cambio vendrán en el apartado correspondiente. 
 
+"El desarrollo del proyecto "decide-rivera" ha seguido un enfoque iterativo y colaborativo. Utilizando herramientas como Git para el control de versiones y la integración continua, el equipo ha podido trabajar de manera eficiente y cohesiva."
+
 ### Entorno de desarrollo (800 palabras aproximadamente)
 Debe explicar cuál es el entorno de desarrollo que ha usado, cuáles son las versiones usadas y qué pasos hay que seguir para instalar tanto su sistema como los subsistemas relacionados para hacer funcionar el sistema al completo. Si se han usado distintos entornos de desarrollo por parte de distintos miembros del grupo, también debe referenciarlo aquí. 
+
+"El entorno de desarrollo para "decide-rivera" se ha centrado en el uso de Django, aprovechando sus capacidades para el desarrollo rápido y seguro de aplicaciones web. Se han utilizado versiones específicas de Django y Python para garantizar la compatibilidad y seguridad del sistema.
+
+Para instalar y configurar el sistema, se han seguido pasos detallados que incluyen la configuración del entorno de desarrollo, la instalación de dependencias y la configuración de bases de datos. El equipo ha utilizado diferentes entornos de desarrollo según las necesidades específicas de cada subsistema, lo que ha permitido una mayor flexibilidad y eficiencia en el desarrollo."
 
 ### Ejercicio de propuesta de cambio
 Se presentará un ejercicio con una propuesta concreta de cambio en la que a partir de un cambio que se requiera, se expliquen paso por paso (incluyendo comandos y uso de herramientas) lo que hay que hacer para realizar dicho cambio. Debe ser un ejercicio ilustrativo de todo el proceso de evolución y gestión de la configuración del proyecto. 
