@@ -11,8 +11,8 @@
 * Antoñanzas del Villar, Lucas (lucantdel@alum.us.es) <br>
 * Garcia Garcia, Jaime (jaigargar@alum.us.es) <br>
 * Gomez Romero, Guillermo (guigomrom@alum.us.es) <br>
-* Gomez Romero, Guillermo (guigomrom@alum.us.es) <br>
-* Gomez Romero, Guillermo (guigomrom@alum.us.es) <br>
+* Moreno Perez, Juan Carlos (juamorper2@alum.us.es) <br>
+* Navarro Sicre, Manuel (mannavsic@alum.us.es) <br>
 
 # Resumen
 
