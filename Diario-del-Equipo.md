@@ -1,6 +1,6 @@
 # Decide-rivera
 
-* Curso 2022/2023
+* Curso 2023/2024
 * Asignatura: Evolución y Gestión de la Configuración
 * Milestone: M3
 
