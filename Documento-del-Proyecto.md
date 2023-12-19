@@ -44,9 +44,99 @@ Se sintetizará de un vistazo lo hecho en el trabajo y los datos fundamentales. 
 Se explicará el sistema desarrollado desde un punto de vista funcional y arquitectónico. Se hará una descripción tanto funcional como técnica de sus componentes y su relación con el resto de subsistemas. Habrá una sección que enumere explícitamente cuáles son los cambios que se han desarrollado para el proyecto. 
 
 ### Visión global del proceso de desarrollo (1.500 palabras aproximadamente)
-Debe dar una visión general del proceso que ha seguido enlazándolo con las herramientas que ha utilizado. Ponga un ejemplo de un cambio que se proponga al sistema y cómo abordaría todo el ciclo hasta tener ese cambio en producción. Los detalles de cómo hacer el cambio vendrán en el apartado correspondiente. 
+En esta sección, proporcionaremos una panorámica del proceso seguido y las herramientas empleadas durante el desarrollo del proyecto. Desde el inicio, nos encontramos con la peculiaridad de comenzar como dos grupos, pero hacia el final de la entrega, cuatro personas abandonaron el proyecto. Esto nos llevó a replantear nuestro enfoque y tomar la decisión de trabajar todos en un grupo en lugar de mantener la estructura inicial de dos grupos.
 
-"El desarrollo del proyecto "decide-rivera" ha seguido un enfoque iterativo y colaborativo. Utilizando herramientas como Git para el control de versiones y la integración continua, el equipo ha podido trabajar de manera eficiente y cohesiva."
+Durante el desarrollo del proyecto, nos encontramos con una serie de desafíos que pusieron a prueba la capacidad del equipo para adaptarse y encontrar soluciones efectivas. La disolución de los dos grupos iniciales hacia el final de la entrega, con la partida de cuatro miembros, fue un punto de inflexión que nos llevó a replantear nuestro enfoque y adoptar una estrategia de trabajo en un único grupo. Esta transición no solo requirió ajustes logísticos, sino también una reevaluación de nuestras metas y asignación de tareas.
+
+El reparto de tareas resultó ser un proceso exitoso, a pesar de los cambios inesperados en la composición del equipo. Cada miembro contribuyó de manera destacada, superando las expectativas incluso en medio de las dificultades. La gestión de la carga de trabajo se realizó con eficiencia, y la fuerte integración originalmente planeada entre los grupos se adaptó a la nueva estructura de trabajo individual.
+
+Una de las decisiones destacadas fue la implementación de una página de inicio que reemplazara la consulta del proyecto desplegado. Esta página incluía un registro de usuarios básico y botones adicionales para mejorar la accesibilidad. Aunque originalmente planeamos implementar un login para los usuarios registrados, nos encontramos con dificultades técnicas que impidieron su realización. También agregamos un atajo conveniente para el login del administrador, simplificando el acceso a funciones clave.
+
+Para ilustrar mejor el proceso de desarrollo, consideremos la funcionalidad de registro de usuarios. Decidimos crear una interfaz intuitiva que permitiera a los usuarios registrarse fácilmente en nuestra plataforma. Sin embargo, durante la implementación, nos enfrentamos a desafíos específicos relacionados con la validación de datos y la integración con otras partes del sistema. Estos desafíos se abordaron mediante la colaboración estrecha entre los miembros del equipo y la realización de pruebas exhaustivas para garantizar la calidad del código.
+
+En lugar de seguir el enfoque GitFlow, optamos por inspeccionar detenidamente el código y realizar merges directos en la rama principal (master). Esta decisión se tomó después de una cuidadosa evaluación de nuestras necesidades y la dinámica del equipo. Presentamos diversas alternativas de políticas de ramas y, tras una votación, elegimos seguir la estrategia definida en el diario de equipo.
+
+En cuanto a la gestión de incidencias, se estableció un protocolo claro para su manejo. La creación de issues se simplificó con plantillas personalizadas y un proceso paso a paso que involucra asignación de tareas, asignación de milestones y seguimiento de estados. Además, definimos un conjunto de normas para los commits, facilitando la colaboración y manteniendo la coherencia en el desarrollo del código.
+
+Gestión de Issues:
+
+1.Crear Issue con nombre de la funcionalidad.
+2.Asignarse la issue cada miembro.
+3.Asignar el milestone correspondiente.
+4.Mover la issue al estado correspondiente (inicialmente Todo o In Progress).
+5.Una vez implementada la funcionalidad, mover a In Review.
+6.Crea una PR y asignar un compañero para su revisión.
+7.El compañero asignado revisa, comenta, mergea, mueve la issue a Done y la cierra
+
+Guía de commits:
+
+Separación del Título y el Cuerpo:
+Utiliza una línea en blanco entre el título del commit y el cuerpo.
+Limita el título a 50 caracteres y el cuerpo a 72 caracteres por línea.
+
+feat: Agregar nueva funcionalidad
+
+Descripción más detallada de la nueva funcionalidad y cómo se implementa.
+
+Tipos de Commit:
+Utiliza palabras clave en el título para indicar el propósito del commit:
+feat (Feature):
+Se utiliza para indicar la adición de una nueva característica o funcionalidad al proyecto.
+feat: Agregar funcionalidad de búsqueda por categoría
+fix:
+Indica la corrección de un error o bug en el código.
+fix: Corregir manejo incorrecto de excepciones en el formulario de registro
+docs:
+Utilizado cuando se realiza una modificación o adición a la documentación del proyecto.
+docs: Actualizar la documentación del API con ejemplos claros
+style:
+Refiere a cambios que no afectan la lógica del código (espacios en blanco, formato, punto y coma, etc.).
+style: Alinear código según estándares de estilo
+refactor:
+Indica una modificación en el código que no corrige errores ni añade nuevas características, sino que mejora la estructura o eficiencia del código existente.
+refactor: Reorganizar la estructura de archivos para mejorar la legibilidad
+test:
+Se refiere a la adición o modificación de pruebas unitarias o pruebas de integración.
+test: Agregar casos de prueba para la funcionalidad de autenticación
+chore:
+Utilizado para cambios en el código que no afectan la lógica de negocio ni las pruebas. Pueden ser tareas de construcción, configuración, etc.
+chore: Actualizar dependencias del proyecto
+
+Título Explicativo:
+El título debe ser conciso pero informativo, describiendo el cambio en términos claros y comprensibles.
+
+Cuerpo Informativo:
+Proporciona detalles adicionales en el cuerpo del commit.
+Explica el porqué del cambio y cualquier información relevante.
+
+Plantilla:
+tipo: asunto
+
+#cuerpo
+
+### tipo
+# feat (nueva funcionalidad)
+# fix (corrección de bugs)
+# research (incorporación de código experimental, puede ser no funcional)
+# refactor (refactorización de código)
+# docs (actualización de documentación)
+# test (incorporación o modificación de tests)
+# conf (modificación de archivos de configuración)
+
+### asunto
+# Consiste en una breve descripción del problema que se ha tratado y que debe de comenzar con un verbo en participio.
+# Se referenciará la issue correspondiente (en caso de existir) tal que: `#<ID_issue>`
+
+### cuerpo (opcional)
+# Se utilizará en caso de que el asunto no sea suficientemente descriptivo.
+
+### Ejemplo
+# conf : Actualizado docker-compose.yml #1
+
+Y la politica de nombramiento de ramas:
+UVUS/[número de issue]-nueva_funcionalidad (palabras separadas por barras bajas y en minúsculas omitiendo artículos y palabras no relevantes)
+
+La estrategia de pruebas adoptada incluyó un enfoque en errores conocidos y valores límite. Además de las pruebas unitarias, incorporamos pruebas con Selenium para garantizar el correcto funcionamiento de las funcionalidades a nivel de usuario. Este enfoque integral nos permitió identificar y abordar posibles problemas de manera proactiva, asegurando una mayor calidad del código.
 
 ### Entorno de desarrollo (800 palabras aproximadamente)
 
