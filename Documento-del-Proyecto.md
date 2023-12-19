@@ -22,12 +22,12 @@ El documento del proyecto tendrá (al menos) que sintetizar los siguientes apart
 
 Miembro del equipo  | Horas | Commits | LoC | Test | Issues | Incremento |
 ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |  ------------- | 
-[Antoñanzas del Villar, Lucas](https://github.com/lucantdel) | 50 | 40 | 401 | 8 | 7 | Exportacion y Importacion de censos en CSV
-[Garcia Garcia, Jaime](https://github.com/jaimegg177) | 45 | 11 | 259 | 6 | 6 | Exportacion y Importacion de censos en XML 
-[Gomez Romero, Guillermo](https://github.com/guillegomezz8) | 45 | 26 | 402 | 6 | 7 | Frontend administracion censo, reutilizacion de censos y nuevos atributos al censo
-[Moreno Perez, Juan Carlos](https://github.com/juancarlos1907) | 48 | 25 | 706 | 6 | 7 | Registro basico de usuarios en un módulo nuevo, autenticación email y página de inicio. 
-[Navarro Sicre, Manuel](https://github.com/mannavsic) | 46 | XX | YY | ZZ | II | Descripción breve  
-**TOTAL** | 234 | tXX | tYY | tZZ | tII 
+[Antoñanzas del Villar, Lucas](https://github.com/lucantdel) | 50 | 53 | 656 | 8 | 7 | Exportacion y Importacion de censos en CSV
+[Garcia Garcia, Jaime](https://github.com/jaimegg177) | 45 | 21 | 309 | 6 | 6 | Exportacion y Importacion de censos en XML 
+[Gomez Romero, Guillermo](https://github.com/guillegomezz8) | 45 | 29 | 429 | 6 | 7 | Frontend administracion censo, reutilizacion de censos y nuevos atributos al censo
+[Moreno Perez, Juan Carlos](https://github.com/juancarlos1907) | 48 | 30 | 706 | 6 | 7 | Registro basico de usuarios en un módulo nuevo, autenticación email y página de inicio. 
+[Navarro Sicre, Manuel](https://github.com/mannavsic) | 46 | 24 | 478 | 6 | 5 | Preguntas multirespuesta  
+**TOTAL** | 234 | 157 | 2578 | 32 | 32 
 
 La tabla contiene la información de cada miembro del proyecto y el total de la siguiente forma: 
   * Horas: número de horas empleadas en el proyecto
