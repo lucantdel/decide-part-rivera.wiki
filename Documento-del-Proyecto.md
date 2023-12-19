@@ -111,27 +111,25 @@ Explica el porqué del cambio y cualquier información relevante.
 
 Plantilla:
 tipo: asunto
+cuerpo
+tipo
+- feat (nueva funcionalidad)
+- fix (corrección de bugs)
+- research (incorporación de código experimental, puede ser no funcional)
+- refactor (refactorización de código)
+- docs (actualización de documentación)
+- test (incorporación o modificación de tests)
+- conf (modificación de archivos de configuración)
 
-#cuerpo
+Asunto
+Consiste en una breve descripción del problema que se ha tratado y que debe de comenzar con un verbo en participio.
+Se referenciará la issue correspondiente (en caso de existir) tal que: `#<ID_issue>`
 
-### tipo
-# feat (nueva funcionalidad)
-# fix (corrección de bugs)
-# research (incorporación de código experimental, puede ser no funcional)
-# refactor (refactorización de código)
-# docs (actualización de documentación)
-# test (incorporación o modificación de tests)
-# conf (modificación de archivos de configuración)
+Cuerpo (opcional)
+Se utilizará en caso de que el asunto no sea suficientemente descriptivo.
 
-### asunto
-# Consiste en una breve descripción del problema que se ha tratado y que debe de comenzar con un verbo en participio.
-# Se referenciará la issue correspondiente (en caso de existir) tal que: `#<ID_issue>`
-
-### cuerpo (opcional)
-# Se utilizará en caso de que el asunto no sea suficientemente descriptivo.
-
-### Ejemplo
-# conf : Actualizado docker-compose.yml #1
+Ejemplo
+conf : Actualizado docker-compose.yml #1
 
 Y la politica de nombramiento de ramas:
 UVUS/[número de issue]-nueva_funcionalidad (palabras separadas por barras bajas y en minúsculas omitiendo artículos y palabras no relevantes)
