@@ -39,7 +39,47 @@ En resumen, este proyecto no solo ha cumplido con sus objetivos técnicos y func
 
 
 ### Descripción del sistema (1.500 palabras aproximadamente)
-Se explicará el sistema desarrollado desde un punto de vista funcional y arquitectónico. Se hará una descripción tanto funcional como técnica de sus componentes y su relación con el resto de subsistemas. Habrá una sección que enumere explícitamente cuáles son los cambios que se han desarrollado para el proyecto. 
+# Descripción del Sistema
+
+En este documento se explicará el sistema desarrollado desde un punto de vista funcional y arquitectónico. Se hará una descripción tanto funcional como técnica de sus componentes y su relación con el resto de subsistemas. Habrá una sección que enumere explícitamente cuáles son los cambios que se han desarrollado para el proyecto.
+
+## Introducción
+
+En este apartado, trataremos detalladamente la descripción del sistema en el que hemos trabajado como **decide-single-rivera**. Explicaremos los aspectos funcionales y arquitectónicos, describiendo de forma más técnica sus componentes, concluyendo con la relación que tienen los subsistemas entre ellos.
+
+## Plataforma Base
+
+El sistema en el que están basados nuestros incrementos es una versión de una plataforma de voto electrónico, llamada "Decide". El objetivo era aplicar cambios e implementar mejoras para practicar los conocimientos de la asignatura, usando este sistema que es un software libre y público cuyo código está disponible en GitHub.
+
+## Arquitectura
+
+La arquitectura está dividida en módulos independientes conectados mediante una API, esto ayuda a desacoplar las dependencias entre la carga de desarrollo para las tareas de los distintos integrantes del equipo. Los módulos son:
+
+- **base**: módulo principal por defecto de Django, contiene todas las funcionalidades comunes con los demás módulos.
+- **auth**: almacena la autenticación de los votantes.
+- **census**: registra el censo que relaciona a los usuarios con las votaciones a las que puedan acceder y en las que pueden participar.
+- **voting**: para la realización de los votos, de forma predeterminada venía solo implementada la votación básica de una sola respuesta a seleccionar. Nosotros hemos implementado la votación multirrespuesta.
+- **booth**: encargada de gestionar la acción de votar por parte de los usuarios. Tiene que haberse iniciado sesión y estar incluido en el censo de la votación en cuestión.
+- **mixnet**: gestiona la criptografía del sistema.
+- **postproc**: hace el recuento de los votos para obtener los resultados de una votación.
+- **Visualizer**: proporciona un frontend simple mostrando una tabla con los resultados, votantes…
+
+## Nuevas Funcionalidades
+
+Ahora, explicaremos las nuevas funcionalidades implementadas por parte de nuestro equipo en este proyecto.
+
+- **Votación preguntas multirrespuesta**: Este tipo de votaciones, aporta la posibilidad de hacer votaciones en las que las preguntas permiten seleccionar varias respuestas de entre las posibles. Hemos tenido que adaptar la forma en la que se registraban los votos ya que ahora se tienen que recontar las opciones elegidas, dentro de las que el votante ha seleccionado.
+- **Registro de usuarios**: el sistema por defecto no contaba con una funcionalidad de registro, sino más bien había que crear un usuario dentro de la consola para administradores de Django y utilizar esos datos para iniciar sesión.
+- **Autenticación por email**: al registrarse se envía un correo para verificar la identidad al correo asociado.
+- **Interfaz página de inicio**: el sistema no tiene una colección de interfaces desarrollada y detallada, por lo que, para gestionar las funcionalidades principales y básicas, se ha diseñado una página sencilla para el inicio.
+- **Interfaz para la administración del censo**: ya que en nuestro proyecto le hemos dado mucha importancia al módulo de censo y tenemos varias funcionalidades implementadas en él, hemos añadido un frontend para gestionar todas las funcionalidades posibles.
+- **Exportación e importación de censo en formato XML**: hemos implementado la posibilidad de exportar todos los registros de censo del sistema de manera sencilla a un archivo de tipo XML. También, la opción de importar entradas de censo para que se registren total o parcialmente, ya que, si el fichero introducido tiene repeticiones, no se duplican, sino que, se añaden las que no existen.
+- **Exportación e importación de censo en formato CSV**: hemos implementado la posibilidad de exportar todos los registros de censo correspondientes a una votación en concreto del sistema de manera sencilla, a un archivo de tipo CSV. También se puede previsualizar antes de exportar. Igual sucede con la importación, se especifica a qué votación se quiere asociar el censo que se quiere introducir en el sistema, y se aporta el fichero .csv.
+- **Reutilización de censo**: hemos añadido la posibilidad de reutilizar el censo de una votación, o varias, para otras votaciones con registros de censo existentes o no.
+
+## Automatización e Integración Continua
+
+Además, en nuestro proyecto le hemos dado mucha importancia a la automatización e integración continua, mejorando mucho los jobs del workflow. Hemos implementado el análisis de la cobertura de código con Codacy, la ejecución de las pruebas, el despliegue en Docker, análisis de código, instalación de dependencias, revisión de los formatos de los commits, dos versiones diferentes de Postgres y Python.
 
 ### Visión global del proceso de desarrollo (1.500 palabras aproximadamente)
 En esta sección, proporcionaremos una panorámica del proceso seguido y las herramientas empleadas durante el desarrollo del proyecto. Desde el inicio, nos encontramos con la peculiaridad de comenzar como dos grupos, pero hacia el final de la entrega, cuatro personas abandonaron el proyecto. Esto nos llevó a replantear nuestro enfoque y tomar la decisión de trabajar todos en un grupo en lugar de mantener la estructura inicial de dos grupos.
