@@ -24,7 +24,7 @@ Miembro del equipo  | Horas | Commits | LoC | Test | Issues | Incremento |
 ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |  ------------- | 
 [Antoñanzas del Villar, Lucas](https://github.com/lucantdel) | 50 | 40 | 401 | 8 | 7 | Exportacion y Importacion de censos en CSV
 [Garcia Garcia, Jaime](https://github.com/jaimegg177) | 45 | 11 | 259 | 6 | 6 | Exportacion y Importacion de censos en XML 
-[Gomez Romero, Guillermo](https://github.com/guillegomezz8) | 45 | 26 | 402 | 6 | 7 | Frontend administracion censo ,Reutilizacion de censos y Nuevos atributos al censo
+[Gomez Romero, Guillermo](https://github.com/guillegomezz8) | 45 | 26 | 402 | 6 | 7 | Frontend administracion censo, reutilizacion de censos y nuevos atributos al censo
 [Moreno Perez, Juan Carlos](https://github.com/juancarlos1907) | 48 | 25 | 706 | 6 | 7 | Registro basico de usuarios en un módulo nuevo, autenticación email y página de inicio. 
 [Navarro Sicre, Manuel](https://github.com/mannavsic) | 46 | XX | YY | ZZ | II | Descripción breve  
 **TOTAL** | 234 | tXX | tYY | tZZ | tII 
