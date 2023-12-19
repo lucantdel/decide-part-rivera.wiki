@@ -61,7 +61,7 @@ Para instalar y configurar el sistema, se han seguido pasos detallados que inclu
    - `source egcenv/bin/activate`
 
 2. Instalación del proyecto:
-   - Accedemos a la carpeta del proyecto e instalamos `requirements.txt` con el siguiente comando: `pip install -r requirements.txt`
+   - Accedemos a la carpeta del proyecto e instalamos `requirements.txt`(https://github.com/lucantdel/decide-part-rivera/blob/master/requirements.txt) con el siguiente comando: `pip install -r requirements.txt`
    - Creamos nuestra base de datos siguiendo los siguientes pasos:
      - `sudo -u postgres psql`
      - `psql -c "create user decide with password 'decide'"`
