@@ -41,8 +41,6 @@ En resumen, este proyecto no solo ha cumplido con sus objetivos técnicos y func
 ### Descripción del sistema (1.500 palabras aproximadamente)
 ## Introducción
 En este apartado, trataremos detalladamente la descripción del sistema en el que hemos trabajado como **decide-single-rivera**. Explicaremos los aspectos funcionales y arquitectónicos, describiendo de forma más técnica sus componentes, concluyendo con la relación que tienen los subsistemas entre ellos.
-
-## Plataforma Base
 El sistema en el que están basados nuestros incrementos es una versión de una plataforma de voto electrónico, llamada "Decide". El objetivo era aplicar cambios e implementar mejoras para practicar los conocimientos de la asignatura, usando este sistema que es un software libre y público cuyo código está disponible en GitHub.
 
 ## Arquitectura
