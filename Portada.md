@@ -15,5 +15,4 @@
 
 ## Enlaces de interés:
 * [repositorio de código](https://github.com/lucantdel/decide-part-rivera) 
-* [sistema desplegado](https://loquesea.com.es) 
-* [cualquier otro enlace de interés](https://loqueseadeinteres.org) 
+* [sistema desplegado](https://jaigargar1.pythonanywhere.com) 
