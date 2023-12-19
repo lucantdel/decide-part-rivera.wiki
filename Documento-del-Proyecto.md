@@ -80,25 +80,25 @@ Descripción más detallada de la nueva funcionalidad y cómo se implementa.
 
 Tipos de Commit:
 Utiliza palabras clave en el título para indicar el propósito del commit:
-feat (Feature):
+-feat (Feature):
 Se utiliza para indicar la adición de una nueva característica o funcionalidad al proyecto.
-feat: Agregar funcionalidad de búsqueda por categoría
-fix:
+-feat: Agregar funcionalidad de búsqueda por categoría
+-fix:
 Indica la corrección de un error o bug en el código.
-fix: Corregir manejo incorrecto de excepciones en el formulario de registro
-docs:
+-fix: Corregir manejo incorrecto de excepciones en el formulario de registro
+-docs:
 Utilizado cuando se realiza una modificación o adición a la documentación del proyecto.
-docs: Actualizar la documentación del API con ejemplos claros
-style:
+-docs: Actualizar la documentación del API con ejemplos claros
+-style:
 Refiere a cambios que no afectan la lógica del código (espacios en blanco, formato, punto y coma, etc.).
-style: Alinear código según estándares de estilo
-refactor:
+-style: Alinear código según estándares de estilo
+-refactor:
 Indica una modificación en el código que no corrige errores ni añade nuevas características, sino que mejora la estructura o eficiencia del código existente.
-refactor: Reorganizar la estructura de archivos para mejorar la legibilidad
-test:
+-refactor: Reorganizar la estructura de archivos para mejorar la legibilidad
+-test:
 Se refiere a la adición o modificación de pruebas unitarias o pruebas de integración.
-test: Agregar casos de prueba para la funcionalidad de autenticación
-chore:
+-test: Agregar casos de prueba para la funcionalidad de autenticación
+-chore:
 Utilizado para cambios en el código que no afectan la lógica de negocio ni las pruebas. Pueden ser tareas de construcción, configuración, etc.
 chore: Actualizar dependencias del proyecto
 
@@ -121,11 +121,11 @@ tipo
 - test (incorporación o modificación de tests)
 - conf (modificación de archivos de configuración)
 
-Asunto
+Asunto:
 Consiste en una breve descripción del problema que se ha tratado y que debe de comenzar con un verbo en participio.
 Se referenciará la issue correspondiente (en caso de existir) tal que: `#<ID_issue>`
 
-Cuerpo (opcional)
+Cuerpo (opcional):
 Se utilizará en caso de que el asunto no sea suficientemente descriptivo.
 
 Ejemplo
