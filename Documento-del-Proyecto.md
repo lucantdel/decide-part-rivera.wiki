@@ -74,31 +74,43 @@ Para instalar y configurar el sistema, se han seguido pasos detallados que inclu
    - Creamos nuestro archivo `local_settings.py` a la altura del archivo `local_settings.example.py` creado como referencia para ajustarlo a nuestra propia configuración. Concretamente cambiaremos los siguientes campos:
 
 ```python
-BASEURL = 'http://10.5.0.1:8000'
+MODULES = [
+    'authentication',
+    'base',
+    'booth',
+    'census',
+    'mixnet',
+    'postproc',
+    'store',
+    'visualizer',
+    'voting',
+    'customuser',
+]
+
+BASEURL = 'http://0.0.0.0:8000'
+
 APIS = {
-   'authentication': BASEURL,
-   'base': BASEURL,
-   'booth': BASEURL,
-   'census': BASEURL,
-   'mixnet': BASEURL,
-   'postproc': BASEURL,
-   'store': BASEURL,
-   'visualizer': BASEURL,
-   'voting': BASEURL,
+    'authentication': BASEURL,
+    'base': BASEURL,
+    'booth': BASEURL,
+    'census': BASEURL,
+    'mixnet': BASEURL,
+    'postproc': BASEURL,
+    'store': BASEURL,
+    'visualizer': BASEURL,
+    'voting': BASEURL,
+    'customuser': BASEURL,
 }
 
-BACKEND_TEST_PORT = 8000
-FRONTEND_TEST_PORT = 5173
-...
-
 DATABASES = {
-   'default': {
-      'ENGINE': 'django.db.backends.postgresql',
-      'NAME': 'postgres',
-      'USER': 'postgres',
-      'HOST': 'db',
-      'PORT': '5432',
-   }
+    'default': {
+        'ENGINE': 'django.db.backends.postgresql',
+        'NAME': 'decidedb',
+        'USER': 'decideuser',
+        'PASSWORD': 'decidepass123', 
+        'HOST': 'localhost',
+        'PORT': '5432',
+    }
 }
 ```
 3. Ejecutar el proyecto:
@@ -136,4 +148,4 @@ Para realizar esta propuesta debemos seguir los siguientes pasos:
 8. Para finalizar crearemos una Pull Request para mergear nuestra rama sobre la rama master, esta rama debera pasar los jobs configurados en Actions y luego debera ser revisado por otro de los miembros del equipo de trabajo, si la Pull Request pasa el Actions y el revisor comprueba que funciona correctamente sera aceptada y mergeada a master.
 
 ### Conclusiones y trabajo futuro
-Como conclusiones, podriamos decir que se ha llevado a cabo un  buen trabaja a pesar de los contratiempos que hemos sufrido ya que en primer momento eramos 2 equipos uno de 3 personas y otro de 5 personas pero por diferentes motivos el segundo equipo ha acabo con solo 2 integrantes por lo que hemos decidido pasar a ser un solo grupo y que nuestro proyecto pasara de part a single, así que aun estos contratiempos hemos logrado desarrollar varias funcionalidades a parte de haber seguido todas la politicas establecidas respecto a commits, gestion de incidencias etc...
+Como conclusiones, podriamos decir que se ha llevado a cabo un  buen trabaja a pesar de los contratiempos que hemos sufrido ya que en primer momento eramos 2 equipos uno de 3 personas y otro de 6 personas pero por diferentes motivos el segundo equipo ha acabo con solo 2 integrantes por lo que hemos decidido pasar a ser un solo grupo y que nuestro proyecto pasara de part a single, así que aun estos contratiempos hemos logrado desarrollar varias funcionalidades a parte de haber seguido todas la politicas establecidas respecto a commits, gestion de incidencias etc...
